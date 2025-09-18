@@ -1,8 +1,4 @@
 # Business-Cards
-Got it 👍 Since your app is still in testing, I’ll draft a **basic Privacy Policy** that you can adapt.
-This will be lightweight but still professional, and you can later expand it if you publish on **Google Play**.
-
----
 
 # Privacy Policy – Business Card App
 
